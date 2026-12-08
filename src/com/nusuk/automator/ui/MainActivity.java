@@ -306,7 +306,7 @@ public class MainActivity extends Activity implements KeyRepository.ChangeListen
         }
         if (!AutomationService.isServiceRunning()) {
             Toast.makeText(this, isAccessibilitySwitchedOn()
-                    ? L.t(this, "Android stopped Nusuk Auto. In Accessibility, turn it off and on again.")
+                    ? L.t(this, "Android stopped Nusuk Indo. In Accessibility, turn it off and on again.")
                     : L.t(this, "Enable the accessibility service first"), Toast.LENGTH_LONG).show();
             openAccessibilitySettings();
             return;
@@ -377,11 +377,11 @@ public class MainActivity extends Activity implements KeyRepository.ChangeListen
         if (Build.VERSION.SDK_INT >= 33 && !isAccessibilitySwitchedOn()) {
             new AlertDialog.Builder(this)
                     .setTitle(L.t(this, "Can't turn it on?"))
-                    .setMessage(L.t(this, "If the Nusuk Auto switch is greyed out or shows \"Restricted setting\":\n\n"
+                    .setMessage(L.t(this, "If the Nusuk Indo switch is greyed out or shows \"Restricted setting\":\n\n"
                             + "1. Tap \"Open App info\"\n"
                             + "2. Tap the 3 dots (top right)\n"
                             + "3. Tap \"Allow restricted settings\"\n"
-                            + "4. Come back and turn on Nusuk Auto in Accessibility"))
+                            + "4. Come back and turn on Nusuk Indo in Accessibility"))
                     .setPositiveButton(L.t(this, "Open App info"), (d, w) -> {
                         try {
                             startActivity(new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
