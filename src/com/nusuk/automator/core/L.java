@@ -179,10 +179,10 @@ public final class L {
         x("Codes are still downloading...", "কোড এখনো ডাউনলোড হচ্ছে...");
         x("No codes yet. Connect to the internet and tap the banner to retry.", "এখনো কোড নেই। ইন্টারনেটে যুক্ত হয়ে ব্যানারে ট্যাপ করো।");
         x("Install the Nusuk app first", "আগে নুসুক অ্যাপ ইনস্টল করো");
-        x("Android stopped Nusuk Auto. In Accessibility, turn it off and on again.", "অ্যান্ড্রয়েড Nusuk Auto বন্ধ করে দিয়েছে। অ্যাক্সেসিবিলিটিতে গিয়ে একবার বন্ধ করে আবার চালু করো।");
+        x("Android stopped Nusuk Indo. In Accessibility, turn it off and on again.", "অ্যান্ড্রয়েড Nusuk Indo বন্ধ করে দিয়েছে। অ্যাক্সেসিবিলিটিতে গিয়ে একবার বন্ধ করে আবার চালু করো।");
         x("Enable the accessibility service first", "আগে অ্যাক্সেসিবিলিটি সার্ভিস চালু করো");
         x("Allow the floating overlay first", "আগে ভাসমান ওভারলের অনুমতি দাও");
-        x("Nusuk Auto isn't connected. In Accessibility, turn Nusuk Auto off and on again.", "Nusuk Auto যুক্ত নেই। অ্যাক্সেসিবিলিটিতে গিয়ে Nusuk Auto একবার বন্ধ করে আবার চালু করো।");
+        x("Nusuk Indo isn't connected. In Accessibility, turn Nusuk Indo off and on again.", "Nusuk Indo যুক্ত নেই। অ্যাক্সেসিবিলিটিতে গিয়ে Nusuk Indo একবার বন্ধ করে আবার চালু করো।");
         x("Play Quiz", "কুইজ খেলো");
         x("Play Quiz isn't available right now.", "এখন কুইজ খেলা যাচ্ছে না।");
         x("OK", "ঠিক আছে");
@@ -282,16 +282,16 @@ public final class L {
         x("Clear all", "সব মুছো");
         x("No notifications yet", "এখনো কোনো নোটিফিকেশন নেই");
         x("News and updates we send from the server will be saved here.", "সার্ভার থেকে পাঠানো খবর ও আপডেট এখানে জমা থাকবে।");
-        x("News and updates from Nusuk Auto", "Nusuk Auto-র খবর ও আপডেট");
+        x("News and updates from Nusuk Indo", "Nusuk Indo-র খবর ও আপডেট");
         r("(.*)Tap to open", "$1ট্যাপ করে খোলো");
 
         // ----- developer -----
         x("Developer", "ডেভেলপার");
-        x("Developer of Nusuk Auto", "Nusuk Auto-র ডেভেলপার");
+        x("Developer of Nusuk Indo", "Nusuk Indo-র ডেভেলপার");
         x("Facebook profile", "ফেসবুক প্রোফাইল");
         x("Join the Facebook group", "ফেসবুক গ্রুপে জয়েন করো");
-        x("Nusuk Auto is an unofficial helper made for Nusuk users. It is not connected to the Nusuk app or the Ministry of Hajj and Umrah.",
-                "Nusuk Auto নুসুক ব্যবহারকারীদের জন্য বানানো একটি অনানুষ্ঠানিক সহায়ক অ্যাপ। নুসুক অ্যাপ বা হজ ও ওমরাহ মন্ত্রণালয়ের সঙ্গে এর কোনো সম্পর্ক নেই।");
+        x("Nusuk Indo is an unofficial helper made for Nusuk users. It is not connected to the Nusuk app or the Ministry of Hajj and Umrah.",
+                "Nusuk Indo নুসুক ব্যবহারকারীদের জন্য বানানো একটি অনানুষ্ঠানিক সহায়ক অ্যাপ। নুসুক অ্যাপ বা হজ ও ওমরাহ মন্ত্রণালয়ের সঙ্গে এর কোনো সম্পর্ক নেই।");
         x("Questions, problems or ideas? Open Help for step-by-step fixes, or write in the Facebook group or to the developer.",
                 "প্রশ্ন, সমস্যা বা আইডিয়া আছে? ধাপে ধাপে সমাধানের জন্য 'সাহায্য' খোলো, অথবা ফেসবুক গ্রুপে বা ডেভেলপারকে লেখো।");
         r("Version (\\d[\\d.]*)", "ভার্সন $1");
@@ -302,7 +302,7 @@ public final class L {
         x("You have the latest version", "তোমার কাছে সর্বশেষ ভার্সন আছে");
         x("Could not check for updates. Check your internet.", "আপডেট দেখা যায়নি। ইন্টারনেট চেক করো।");
         x("This version no longer works properly. Please install the new version to continue.", "এই ভার্সন আর ঠিকভাবে কাজ করে না। চালিয়ে যেতে নতুন ভার্সন ইনস্টল করো।");
-        x("A new version of Nusuk Auto is ready.", "Nusuk Auto-র নতুন ভার্সন প্রস্তুত।");
+        x("A new version of Nusuk Indo is ready.", "Nusuk Indo-র নতুন ভার্সন প্রস্তুত।");
         x("When the download finishes, open it and tap Update.", "ডাউনলোড শেষ হলে সেটি খুলে Update-এ ট্যাপ করো।");
         x("What's new:", "নতুন কী আছে:");
         x("Your progress is kept when you update.", "আপডেট করলেও তোমার অগ্রগতি থেকে যাবে।");
@@ -336,14 +336,14 @@ public final class L {
         x("Couldn't download codes. Tap to retry", "কোড ডাউনলোড হয়নি। আবার চেষ্টা করতে ট্যাপ করো");
         x("No codes yet. Connect to the internet and tap the banner to retry.", "এখনো কোড নেই। নেট অন করে ব্যানারে ট্যাপ করো।");
         x("Install the Nusuk app first", "আগে নুসুক অ্যাপ ইনস্টল করো");
-        x("Android stopped Nusuk Auto. In Accessibility, turn it off and on again.", "অ্যান্ড্রয়েড Nusuk Auto বন্ধ করে দিয়েছে। অ্যাক্সেসিবিলিটিতে গিয়ে অফ করে আবার অন করো।");
+        x("Android stopped Nusuk Indo. In Accessibility, turn it off and on again.", "অ্যান্ড্রয়েড Nusuk Indo বন্ধ করে দিয়েছে। অ্যাক্সেসিবিলিটিতে গিয়ে অফ করে আবার অন করো।");
         x("Enable the accessibility service first", "আগে অ্যাক্সেসিবিলিটি সার্ভিস অন করো");
         x("Allow the floating overlay first", "আগে ফ্লোটিং ওভারলে অ্যালাউ করো");
         x("Can't turn it on?", "অন করতে পারছ না?");
-        x("If the Nusuk Auto switch is greyed out or shows \"Restricted setting\":\n\n1. Tap \"Open App info\"\n2. Tap the 3 dots (top right)\n3. Tap \"Allow restricted settings\"\n4. Come back and turn on Nusuk Auto in Accessibility", "Nusuk Auto-র সুইচ ধূসর হয়ে থাকলে বা \"Restricted setting\" দেখালে:\n\n১. \"Open App info\"-তে ট্যাপ করো\n২. ওপরে ডানে ৩ ডটে ট্যাপ করো\n৩. \"Allow restricted settings\"-এ ট্যাপ করো\n৪. ফিরে এসে অ্যাক্সেসিবিলিটিতে Nusuk Auto অন করো");
+        x("If the Nusuk Indo switch is greyed out or shows \"Restricted setting\":\n\n1. Tap \"Open App info\"\n2. Tap the 3 dots (top right)\n3. Tap \"Allow restricted settings\"\n4. Come back and turn on Nusuk Indo in Accessibility", "Nusuk Indo-র সুইচ ধূসর হয়ে থাকলে বা \"Restricted setting\" দেখালে:\n\n১. \"Open App info\"-তে ট্যাপ করো\n২. ওপরে ডানে ৩ ডটে ট্যাপ করো\n৩. \"Allow restricted settings\"-এ ট্যাপ করো\n৪. ফিরে এসে অ্যাক্সেসিবিলিটিতে Nusuk Indo অন করো");
         x("Open App info", "অ্যাপ ইনফো খোলো");
         x("Open Accessibility", "অ্যাক্সেসিবিলিটি খোলো");
-        x("Nusuk Auto isn't connected. In Accessibility, turn Nusuk Auto off and on again.", "Nusuk Auto কানেক্টেড নেই। অ্যাক্সেসিবিলিটিতে গিয়ে Nusuk Auto অফ করে আবার অন করো।");
+        x("Nusuk Indo isn't connected. In Accessibility, turn Nusuk Indo off and on again.", "Nusuk Indo কানেক্টেড নেই। অ্যাক্সেসিবিলিটিতে গিয়ে Nusuk Indo অফ করে আবার অন করো।");
         x("Play Quiz", "কুইজ খেলো");
         r("Daily limit resets every day at (.+?) \\(your time\\)", "লিমিট রোজ $1-এ রিসেট (তোমার সময়)");
         r("Daily limit resets every day at (.+)", "লিমিট রোজ $1-এ রিসেট হয়");
@@ -383,11 +383,11 @@ public final class L {
         x("Nothing yet. Codes you add and questions the app solves are counted here by day.", "এখনো কিছু নেই। তুমি যত কোড অ্যাড করবে আর অ্যাপ যত প্রশ্ন সলভ করবে, দিন অনুযায়ী এখানে দেখা যাবে।");
         x("Clear all", "সব ক্লিয়ার");
         x("News and updates we send from the server will be saved here.", "সার্ভার থেকে পাঠানো নিউজ আর আপডেট এখানে জমা থাকবে।");
-        x("News and updates from Nusuk Auto", "Nusuk Auto-র নিউজ ও আপডেট");
+        x("News and updates from Nusuk Indo", "Nusuk Indo-র নিউজ ও আপডেট");
         r("(.*)Tap to open", "$1ট্যাপ করে ওপেন করো");
         x("Join the Facebook group", "ফেসবুক গ্রুপে জয়েন করো");
-        x("Nusuk Auto is an unofficial helper made for Nusuk users. It is not connected to the Nusuk app or the Ministry of Hajj and Umrah.",
-                "Nusuk Auto নুসুক ইউজারদের জন্য বানানো একটা আনঅফিশিয়াল হেল্পার অ্যাপ। নুসুক অ্যাপ বা হজ ও ওমরাহ মন্ত্রণালয়ের সাথে এর কোনো সম্পর্ক নেই।");
+        x("Nusuk Indo is an unofficial helper made for Nusuk users. It is not connected to the Nusuk app or the Ministry of Hajj and Umrah.",
+                "Nusuk Indo নুসুক ইউজারদের জন্য বানানো একটা আনঅফিশিয়াল হেল্পার অ্যাপ। নুসুক অ্যাপ বা হজ ও ওমরাহ মন্ত্রণালয়ের সাথে এর কোনো সম্পর্ক নেই।");
         x("Questions, problems or ideas? Open Help for step-by-step fixes, or write in the Facebook group or to the developer.",
                 "কোনো প্রশ্ন, সমস্যা বা আইডিয়া আছে? স্টেপ বাই স্টেপ সমাধানের জন্য 'হেল্প' ওপেন করো, অথবা ফেসবুক গ্রুপে বা ডেভেলপারকে লেখো।");
         x("Couldn't load the tutorials.\nCheck your internet, then tap here to try again.", "টিউটোরিয়াল লোড হয়নি।\nনেট চেক করে এখানে ট্যাপ করে আবার চেষ্টা করো।");
@@ -395,7 +395,7 @@ public final class L {
         x("You have the latest version", "তুমি লেটেস্ট ভার্সনেই আছো");
         x("Could not check for updates. Check your internet.", "আপডেট চেক করা যায়নি। নেট চেক করো।");
         x("This version no longer works properly. Please install the new version to continue.", "এই ভার্সন আর ঠিকমতো কাজ করে না। চালিয়ে যেতে নতুন ভার্সন ইনস্টল করো।");
-        x("A new version of Nusuk Auto is ready.", "Nusuk Auto-র নতুন ভার্সন এসেছে।");
+        x("A new version of Nusuk Indo is ready.", "Nusuk Indo-র নতুন ভার্সন এসেছে।");
         x("When the download finishes, open it and tap Update.", "ডাউনলোড শেষ হলে ফাইলটা ওপেন করে Update-এ ট্যাপ করো।");
         x("Your progress is kept when you update.", "আপডেট করলেও তোমার প্রোগ্রেস থেকে যাবে।");
         x("Update required", "আপডেট দরকার");
@@ -424,8 +424,8 @@ public final class L {
         x("Nothing to add.", "যোগ করার মতো কিছু নেই।");
         r("＝  (\\d+) already in the list", "＝  $1টা আগে থেকেই লিস্টে আছে");
         x("Allow installing updates", "আপডেট ইনস্টলের অনুমতি দাও");
-        x("Android needs your OK once so Nusuk Auto can install its own updates. Turn on \"Allow from this source\", then come back and tap Update again.",
-                "অ্যান্ড্রয়েডের একবার তোমার অনুমতি লাগবে, যাতে Nusuk Auto নিজে আপডেট ইনস্টল করতে পারে। \"Allow from this source\" অন করো, তারপর ফিরে এসে আবার Update চাপো।");
+        x("Android needs your OK once so Nusuk Indo can install its own updates. Turn on \"Allow from this source\", then come back and tap Update again.",
+                "অ্যান্ড্রয়েডের একবার তোমার অনুমতি লাগবে, যাতে Nusuk Indo নিজে আপডেট ইনস্টল করতে পারে। \"Allow from this source\" অন করো, তারপর ফিরে এসে আবার Update চাপো।");
         x("Open settings", "সেটিংস খোলো");
         x("Cancel", "বাতিল");
         x("Downloading...", "ডাউনলোড হচ্ছে...");
