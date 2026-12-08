@@ -651,7 +651,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
                     android:layout_marginStart="70dp"
-                    android:background="#F0EEEC" />
+                    android:background="#F0EEEC"
+                    android:visibility="gone" />
                 <LinearLayout
                     android:id="@+id/btnHelp"
                     android:layout_width="match_parent"
@@ -663,7 +664,8 @@
                     android:minHeight="64dp"
                     android:orientation="horizontal"
                     android:paddingStart="16dp"
-                    android:paddingEnd="14dp">
+                    android:paddingEnd="14dp"
+                    android:visibility="gone">
 
                     <FrameLayout
                         android:layout_width="40dp"
@@ -695,7 +697,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
                     android:layout_marginStart="70dp"
-                    android:background="#F0EEEC" />
+                    android:background="#F0EEEC"
+                    android:visibility="gone" />
                 <LinearLayout
                     android:id="@+id/btnCredit"
                     android:layout_width="match_parent"
@@ -707,7 +710,8 @@
                     android:minHeight="64dp"
                     android:orientation="horizontal"
                     android:paddingStart="16dp"
-                    android:paddingEnd="14dp">
+                    android:paddingEnd="14dp"
+                    android:visibility="gone">
 
                     <FrameLayout
                         android:layout_width="40dp"
@@ -739,7 +743,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
                     android:layout_marginStart="70dp"
-                    android:background="#F0EEEC" />
+                    android:background="#F0EEEC"
+                    android:visibility="gone" />
                 <LinearLayout
                     android:id="@+id/btnShare"
                     android:layout_width="match_parent"
@@ -751,7 +756,8 @@
                     android:minHeight="64dp"
                     android:orientation="horizontal"
                     android:paddingStart="16dp"
-                    android:paddingEnd="14dp">
+                    android:paddingEnd="14dp"
+                    android:visibility="gone">
 
                     <FrameLayout
                         android:layout_width="40dp"
@@ -789,7 +795,8 @@
                 android:background="@drawable/promo_fitan"
                 android:clickable="true"
                 android:clipToOutline="true"
-                android:focusable="true">
+                android:focusable="true"
+                android:visibility="gone">
 
                 <ImageView
                     android:layout_width="120dp"
@@ -913,7 +920,8 @@
                 android:paddingEnd="10dp"
                 android:text="About developer"
                 android:textColor="#78716C"
-                android:textSize="15sp" />
+                android:textSize="15sp"
+                android:visibility="gone" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -921,7 +929,8 @@
                 android:importantForAccessibility="no"
                 android:text="·"
                 android:textColor="#D6D3D1"
-                android:textSize="15sp" />
+                android:textSize="15sp"
+                android:visibility="gone" />
 
             <TextView
                 android:id="@+id/tvAppVersion"
