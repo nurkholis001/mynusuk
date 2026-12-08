@@ -85,7 +85,7 @@ public class DeveloperActivity extends ScreenActivity {
         TextView name = text(Links.DEV_NAME, 22, getColor(R.color.text_primary));
         name.setGravity(Gravity.CENTER);
         c.addView(name, lp(-2, -2, 14));
-        TextView role = text("Developer of Nusuk Auto", 16, getColor(R.color.text_secondary));
+        TextView role = text("Developer of Nusuk Indo", 16, getColor(R.color.text_secondary));
         role.setGravity(Gravity.CENTER);
         c.addView(role, lp(-2, -2, 3));
 
@@ -105,7 +105,7 @@ public class DeveloperActivity extends ScreenActivity {
         // ----- the app -----
         label("About the app", 22);
         LinearLayout about = card(8);
-        about.addView(text("Nusuk Auto is an unofficial helper made for Nusuk users. It is not connected to the Nusuk app or the Ministry of Hajj and Umrah.", 16, 0xFF44403C));
+        about.addView(text("Nusuk Indo is an unofficial helper made for Nusuk users. It is not connected to the Nusuk app or the Ministry of Hajj and Umrah.", 16, 0xFF44403C));
         about.addView(text("Questions, problems or ideas? Open Help for step-by-step fixes, or write in the Facebook group or to the developer.", 16, 0xFF44403C), lp(-1, -2, 10));
         String v = com.nusuk.automator.core.AppInfo.versionName(this);
         about.addView(text("Version " + v, 15, getColor(R.color.text_secondary)), lp(-2, -2, 12));
