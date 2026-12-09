@@ -2,5 +2,5 @@
 <resources>
     <string name="app_name">Nusuk Indo</string>
     <string name="accessibility_service_description">Automates code injection and quiz gameplay for the Nusuk app.</string>
-    <string name="api_base" translatable="false">Nusuk Indo</string>
+    <string name="api_base" translatable="false">https://nusuk.minbars.net</string>
 </resources>
